@@ -1,0 +1,172 @@
+# ==================================
+# ROOT LEVEL
+# ==================================
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# ==================================
+# BACKEND (Rust/Actix)
+# ==================================
+
+backend/target/
+backend/**/*.rs.bk
+backend/*.pdb
+backend/Cargo.lock
+
+# SQLx offline mode
+backend/.sqlx/
+
+# Rust debug
+backend/debug/
+backend/target/
+backend/**/*.o
+backend/**/*.so
+backend/**/*.rlib
+backend/**/*.dll
+
+# ==================================
+# FRONTEND (Next.js)
+# ==================================
+
+# Dependencies
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+
+# Testing
+frontend/coverage/
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+
+# Production
+frontend/build
+
+# Misc
+frontend/.DS_Store
+frontend/*.pem
+
+# Debug
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Vercel
+frontend/.vercel
+
+# Typescript
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# ==================================
+# LOGS
+# ==================================
+
+*.log
+logs/
+*.log.*
+
+# ==================================
+# DATABASE
+# ==================================
+
+# PostgreSQL
+*.dump
+*.sql.backup
+pgdata/
+postgres-data/
+
+# SQLite (caso use para testes)
+*.db
+*.sqlite
+*.sqlite3
+
+# ==================================
+# DOCKER
+# ==================================
+
+# Docker volumes
+docker-compose.override.yml
+.dockerignore
+
+# ==================================
+# SYSTEM FILES
+# ==================================
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ==================================
+# TEMPORARY FILES
+# ==================================
+
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# ==================================
+# SECURITY
+# ==================================
+
+# Private keys
+*.pem
+*.key
+*.cert
+*.crt
+secrets/
+
+# ==================================
+# TESTING
+# ==================================
+
+# Test coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# ==================================
+# MISCELLANEOUS
+# ==================================
+
+# Package manager locks (optional - some prefer to commit these)
+# Uncomment if you don't want to track lock files
+# frontend/package-lock.json
+# frontend/yarn.lock
+# frontend/pnpm-lock.yaml
+
+# Backup files
+*~
+*.orig
